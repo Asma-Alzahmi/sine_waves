@@ -18,7 +18,6 @@ An interactive Streamlit application that visualizes moving 3D sea waves generat
 - NumPy
 - Matplotlib 3D plotting
 
-![Preview](./Screenshot%202025-11-12%20133610.png)
 
 ## Run locally
 
